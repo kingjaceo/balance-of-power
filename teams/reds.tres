@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Team" format=3 uid="uid://bynnq6yrk37yb"]
+
+[ext_resource type="Script" uid="uid://bgoae71v6ae8e" path="res://moves/move.gd" id="1_1cnbr"]
+[ext_resource type="Script" uid="uid://d1723cik5er6f" path="res://moves/move_token.gd" id="2_7h00w"]
+[ext_resource type="Script" uid="uid://dmtfybh5l82co" path="res://teams/team.gd" id="2_uy63o"]
+
+[sub_resource type="Resource" id="Resource_rypom"]
+script = ExtResource("1_1cnbr")
+metadata/_custom_type_script = "uid://bgoae71v6ae8e"
+
+[sub_resource type="Resource" id="Resource_uec5x"]
+script = ExtResource("2_7h00w")
+radius = 3
+display_name = "Move Token"
+description = "pretty far!"
+metadata/_custom_type_script = "uid://d1723cik5er6f"
+
+[resource]
+script = ExtResource("2_uy63o")
+id = 1
+team_name = "The Reds"
+color = Color(0.63888407, 2.0214916e-06, 4.813075e-07, 1)
+available_moves = Array[ExtResource("1_1cnbr")]([SubResource("Resource_rypom"), SubResource("Resource_uec5x")])
+metadata/_custom_type_script = "uid://dmtfybh5l82co"

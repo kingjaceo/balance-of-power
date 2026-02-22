@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Team" format=3 uid="uid://chaac71bdqgyr"]
+
+[ext_resource type="Script" uid="uid://bgoae71v6ae8e" path="res://moves/move.gd" id="1_0o63s"]
+[ext_resource type="Script" uid="uid://d1723cik5er6f" path="res://moves/move_token.gd" id="2_7gk7k"]
+[ext_resource type="Script" uid="uid://dmtfybh5l82co" path="res://teams/team.gd" id="2_e5i2h"]
+
+[sub_resource type="Resource" id="Resource_xdryk"]
+script = ExtResource("1_0o63s")
+metadata/_custom_type_script = "uid://bgoae71v6ae8e"
+
+[sub_resource type="Resource" id="Resource_e5i2h"]
+script = ExtResource("1_0o63s")
+metadata/_custom_type_script = "uid://bgoae71v6ae8e"
+
+[sub_resource type="Resource" id="Resource_c18l0"]
+script = ExtResource("2_7gk7k")
+radius = 1
+display_name = "Move Token"
+metadata/_custom_type_script = "uid://d1723cik5er6f"
+
+[resource]
+script = ExtResource("2_e5i2h")
+id = 2
+team_name = "The State"
+color = Color(0.01570699, 0.24841484, 0.9999997, 1)
+available_moves = Array[ExtResource("1_0o63s")]([SubResource("Resource_xdryk"), SubResource("Resource_e5i2h"), SubResource("Resource_c18l0")])
+metadata/_custom_type_script = "uid://dmtfybh5l82co"
